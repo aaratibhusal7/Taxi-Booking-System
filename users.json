@@ -1,0 +1,23 @@
+{
+    "arti@gmail.com": {
+        "name": "Aarati Bhusal",
+        "email": "arti@gmail.com",
+        "phone": "9768389579",
+        "password": "123456",
+        "role": "Customer"
+    },
+    "aaratibhusal@gmail.com": {
+        "name": "Aarati Bhusal",
+        "email": "aaratibhusal@gmail.com",
+        "phone": "9768389579",
+        "password": "123456",
+        "role": "Customer"
+    },
+    "bsxjhasb@gmail.com": {
+        "name": "arbedfbfbj",
+        "email": "bsxjhasb@gmail.com",
+        "phone": "1234567890",
+        "password": "123456",
+        "role": "Driver"
+    }
+}
